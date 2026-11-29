@@ -12,7 +12,7 @@ Elle ne vous ressuscite pas.
 
 ### <img src="images/invisibility_cloak.png" height="60" alt=""> Cape d'invisibilité
 
-Portée à la place du plastron, elle vous rend totalement invisible, armure et pseudo compris. Mais on peut toujours vous toucher, et vous ne pouvez ni frapper un joueur ni lancer un sort, jusqu'à 1 seconde après l'avoir retirée.
+Portée à la place du plastron, elle vous rend totalement invisible, armure et pseudo compris. Mais on peut toujours vous toucher, et vous ne pouvez ni frapper un joueur ni lancer un sort, jusqu'à 1 seconde après l'avoir retirée. Elle empêche aussi de prendre le drapeau.
 
 ## Le Maître de la Mort
 

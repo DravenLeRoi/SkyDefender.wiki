@@ -8,7 +8,7 @@
 2. À 40 minutes, le bouclier éclate et le PvP s'active.
 3. À 1 h, un brouillard se referme jusqu'au château.
 4. À 1 h 30, c'est le deathmatch : une mort élimine, et le drapeau est révélé à tous.
-5. L'attaquant qui tient 12 secondes près du drapeau gagne seul. Si plus aucun attaquant n'est en vie, les défenseurs gagnent ensemble.
+5. L'attaquant qui tient 12 secondes près du drapeau (5 en deathmatch) gagne seul. Si plus aucun attaquant n'est en vie, les défenseurs gagnent ensemble.
 
 Ces horaires sont ceux d'une partie habituelle. L'hôte peut les changer à chaque event.
 

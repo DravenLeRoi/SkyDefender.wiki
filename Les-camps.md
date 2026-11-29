@@ -7,13 +7,14 @@
 | **Cœurs** | 15 | 10 |
 | **Départ** | Grande Salle du château | Au sol, dispersés autour de la carte |
 | **Dégâts entre alliés** | Non | Oui |
+| **Chat écrit** | Entre défenseurs, `!` pour parler à tous | Lu par tout le monde |
 | **Après une mort** | Retour sur l'île 15 s plus tard, stuff conservé | Éliminé, le stuff tombe |
 
 Le nombre de places, de vies et de cœurs est réglable par l'hôte.
 
 ## La particularité : un seul attaquant gagne
 
-Les attaquants ont un chat commun et peuvent s'allier. Mais à la fin, celui qui prend le drapeau est l'unique vainqueur : **tous les autres attaquants perdent**, même ses alliés. Ils peuvent donc se frapper, s'ensorceler, et interrompre la prise d'un autre.
+Les attaquants peuvent s'allier, mais ils n'ont pas de chat d'équipe : tout le monde lit leurs messages. À la fin, celui qui prend le drapeau est l'unique vainqueur : **tous les autres attaquants perdent**, même ses alliés. Ils peuvent donc se frapper, s'ensorceler, et interrompre la prise d'un autre.
 
 Les défenseurs, eux, gagnent ou perdent ensemble.
 

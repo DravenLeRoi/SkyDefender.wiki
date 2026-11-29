@@ -23,10 +23,10 @@ Non. Votre style dépend des [sorts](Les-sorts) que vous apprenez.
 Non. Le deathmatch pousse la partie à se terminer.
 
 **Comment parler à tout le monde dans le chat ?**
-Mettez `!` devant votre message. Sinon, il va à votre équipe.
+Attaquant : écrivez normalement, tout le monde vous lit. Défenseur : mettez `!` devant votre message, sinon seuls les défenseurs le reçoivent.
 
 **Où trouver les règles en jeu ?**
-Dans le livre des règles, au lobby et dans votre inventaire de départ.
+Faites un clic droit avec le livre des règles, au lobby ou en partie : il ouvre ce wiki.
 
 **Quelle est l'adresse du serveur ?**
 Elle est donnée uniquement au moment de l'event.
